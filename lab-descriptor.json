@@ -15,70 +15,70 @@
         "name": "Monostable and Bistable Multivibrator",
         "short-name": "monostable-bistable-multivibrator",
         "repo": "https://github.com/virtual-labs/exp-bistable-multivibrator-nitk",
-        "tag": "v1.0.0",
+        "tag": "v1.0.2",
         "deploy": true
     },
     {
         "name": "Viscosity by Stokes Method",
         "short-name": "viscosity-stokes",
         "repo": "https://github.com/virtual-labs/exp-stokes-method-nitk",
-        "tag": "v1.0.0",
+        "tag": "v1.0.2",
         "deploy": true
     },
     {
         "name": "Hall-Effect: Determination of Carrier Concentration",
         "short-name": "hall-effect",
         "repo": "https://github.com/virtual-labs/exp-hall-effect-nitk",
-        "tag": "v1.0.0",
+        "tag": "v1.0.1",
         "deploy": true
     },
     {
         "name": "Zeeman Effect",
         "short-name": "zeeman-effect",
         "repo": "https://github.com/virtual-labs/exp-zeeman-effect-nitk",
-        "tag": "v1.0.0",
+        "tag": "v1.0.1",
         "deploy": true
     },
     {
         "name": "Phase Shift Oscillator",
         "short-name": "phase-shift-oscillator",
         "repo": "https://github.com/virtual-labs/exp-phase-shift-oscillator-nitk",
-        "tag": "v1.0.0",
+        "tag": "v1.0.1",
         "deploy": true
     },
     {
         "name": "Half/Full Wave Rectifier",
         "short-name": "half-full-wave-rectifier",
         "repo": "https://github.com/virtual-labs/exp-wave-rectifier-nitk",
-        "tag": "v1.0.0",
+        "tag": "v1.0.1",
         "deploy": true
     },
     {
         "name": "Surface Tension of Water and Kerosene by Drop Weight Method",
         "short-name": "surface-tension",
         "repo": "https://github.com/virtual-labs/exp-drop-weight-method-nitk",
-        "tag": "v1.0.0",
+        "tag": "v1.0.1",
         "deploy": true
     },
     {
         "name": "Helmholtz Oscillator/Resonator",
         "short-name": "helmholtz-oscillator",
         "repo": "https://github.com/virtual-labs/exp-helmholtz-oscillator-nitk",
-        "tag": "v1.0.0",
+        "tag": "v1.0.1",
         "deploy": true
     },
     {
         "name": "Double Pendulum",
         "short-name": "double-pendulum",
         "repo": "https://github.com/virtual-labs/exp-double-pendulum-nitk",
-        "tag": "v1.0.0",
+        "tag": "v1.0.1",
         "deploy": true
     },
     {
         "name": "Kerr Effect",
         "short-name": "kerr-effect",
         "repo": "https://github.com/virtual-labs/exp-kerr-effect-nitk",
-        "tag": "v1.0.0",
+        "tag": "v1.0.1",
         "deploy": true
     }
 ],
